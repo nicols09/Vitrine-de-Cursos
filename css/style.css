@@ -1,104 +1,317 @@
-.categoria-negocios { border-left-color: #2563eb; }
-.categoria-idiomas { border-left-color: #16a34a; }
-.categoria-design { border-left-color: #d97706; }
-.categoria-padrao { border-left-color: #6b7280; }
+/* Estilos da Vitrine de Cursos */
 
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #263238;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #243b53;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+    color: #e1e8ed;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Busca e filtro */
 .controles-filtro {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
 }
 
 .controles-filtro div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  flex: 1;
-  min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 220px;
+    gap: 6px;
 }
 
-.secao-cadastro {
-  margin-top: 2rem;
-  padding: 1.5rem;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  background-color: #f9fafb;
+label {
+    font-weight: bold;
 }
 
-.campo-form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  margin-bottom: 1rem;
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd2d9;
+    border-radius: 5px;
+    font: inherit;
+    background-color: white;
 }
 
-.campo-form-checkbox {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 1rem;
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #8fb8df;
+    border-color: #3973a5;
 }
 
-.campo-invalido {
-  border: 2px solid #dc2626;
-  background-color: #fef2f2;
-}
-
-.mensagem-erro {
-  color: #dc2626;
-  font-weight: bold;
-  margin-top: 0.75rem;
-}
-
-.mensagem-sucesso {
-  color: #16a34a;
-  font-weight: bold;
-  margin-top: 0.75rem;
-}
-
-.curso-indisponivel {
-  opacity: 0.72;
-  background-color: #f3f4f6;
-}
-
-.botao-status {
-  margin-top: auto;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  background-color: #ffffff;
-  cursor: pointer;
-  font-weight: 600;
-}
-
-.botao-status:hover {
-  background-color: #e2e8f0;
-}
-
+/* Painel de estatísticas */
 .painel-estatisticas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 1rem;
-  margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 24px;
 }
 
 .card-estatistica {
-  background-color: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  padding: 0.85rem 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    background-color: white;
+    border: 1px solid #dce2e7;
+    border-radius: 7px;
 }
 
 .card-estatistica span {
-  font-size: 0.85rem;
-  color: #475569;
+    color: #596873;
+    font-size: 14px;
 }
 
 .card-estatistica strong {
-  font-size: 1.1rem;
-  color: #0f172a;
+    color: #243b53;
+    font-size: 20px;
+}
+
+/* Lista e cards dos cursos */
+.grade-cursos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card-curso {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 18px;
+    background-color: white;
+    border: 1px solid #dce2e7;
+    border-left: 5px solid #64748b;
+    border-radius: 7px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.card-curso h3 {
+    margin: 0;
+    color: #243b53;
+    font-size: 18px;
+}
+
+.badge-categoria {
+    align-self: flex-start;
+    padding: 4px 9px;
+    border-radius: 4px;
+    background-color: #e8edf2;
+    color: #34495e;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.descricao-curso {
+    margin: 0;
+    color: #596873;
+}
+
+.carga-horaria,
+.status-curso {
+    margin: 0;
+    font-size: 14px;
+}
+
+.status-curso {
+    font-weight: bold;
+    color: #26734d;
+}
+
+/* Cores das categorias */
+.categoria-negocios {
+    border-left-color: #3973a5;
+}
+
+.categoria-idiomas {
+    border-left-color: #32936f;
+}
+
+.categoria-design {
+    border-left-color: #c58a32;
+}
+
+.categoria-padrao {
+    border-left-color: #64748b;
+}
+
+/* Curso com turma lotada */
+.curso-indisponivel {
+    background-color: #f0f1f2;
+    opacity: 0.8;
+}
+
+.curso-indisponivel .status-curso {
+    color: #a33a3a;
+}
+
+/* Botão de disponibilidade */
+.botao-status {
+    margin-top: auto;
+    padding: 9px 12px;
+    border: 1px solid #b8c4ce;
+    border-radius: 5px;
+    background-color: #edf2f6;
+    color: #243b53;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-status:hover {
+    background-color: #dce6ee;
+}
+
+/* Formulário de cadastro */
+.secao-cadastro {
+    margin-top: 30px;
+    padding: 22px;
+    background-color: white;
+    border: 1px solid #dce2e7;
+    border-radius: 7px;
+}
+
+.secao-cadastro h2 {
+    margin-top: 0;
+    color: #243b53;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.campo-form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.campo-form-checkbox input {
+    width: auto;
+}
+
+#form-curso button[type="submit"] {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    background-color: #243b53;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#form-curso button[type="submit"]:hover {
+    background-color: #345675;
+}
+
+/* Mensagens e validação */
+.campo-invalido {
+    border: 2px solid #c62828;
+    background-color: #fff1f1;
+}
+
+.mensagem-erro {
+    margin-top: 12px;
+    color: #c62828;
+    font-weight: bold;
+}
+
+.mensagem-sucesso {
+    margin-top: 12px;
+    color: #26734d;
+    font-weight: bold;
+}
+
+.mensagem-vazia {
+    grid-column: 1 / -1;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #dce2e7;
+    border-radius: 7px;
+    color: #596873;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 40px;
+    padding: 18px;
+    background-color: #243b53;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Ajustes para tablets e celulares */
+@media (max-width: 800px) {
+    .painel-estatisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grade-cursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .painel-estatisticas,
+    .grade-cursos {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-cadastro {
+        padding: 16px;
+    }
 }
